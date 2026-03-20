@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador GitHub</title>
+    <link rel="stylesheet" href="buscadorGitHub.css">
+</head>
+<body>
+    <div class="buscador">
+     <input type="text" id="usuario_Buscar" placeholder="Usuario de GitHub...">
+     <button id="boton_Buscar">Buscar</button>
+    </div>
+
+    <div id="loader" class="loader" style="display: none;">
+        <div class="spinner"></div>
+        <p>Cargando...</p>
+    </div>
+
+    <div id="error_container"></div>
+
+    <div id="perfil_container"></div>
+    <div id="repos_container"></div>
+    <script src="buscadorGitHub.js"></script>
+</body>
